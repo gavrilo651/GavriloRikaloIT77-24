@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://TVOJ-USERNAME.github.io/GavriloRikaloVD2026/sitemap.xml
