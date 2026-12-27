@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gavrilo651.github.io/GavriloRikaloIT77-24/sitemap.xml
